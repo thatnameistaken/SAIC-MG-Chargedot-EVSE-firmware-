@@ -33,6 +33,28 @@ This project aims to document the hardware, firmware, communication protocols an
 
 Some component identities and functions remain unconfirmed.
 
+## Photos
+
+<table>
+  <tr>
+    <td width="20%">
+      <img width="100%" alt="Photo 1" src="https://github.com/user-attachments/assets/47f238fd-aecb-4b21-81ed-bdd1b6289b2f" />
+    </td>
+    <td width="20%">
+      <img width="100%" alt="Photo 2" src="https://github.com/user-attachments/assets/8a2b332d-3181-4162-9e43-f35ea5a0b2eb" />
+    </td>
+    <td width="20%">
+      <img width="100%" alt="Photo 3" src="https://github.com/user-attachments/assets/b98100e7-37eb-4348-baa1-c19e3bee14e4" />
+    </td>
+    <td width="20%">
+      <img width="100%" alt="Photo 4" src="https://github.com/user-attachments/assets/8e665359-1bed-463f-ac9b-2c66bfcfb791" />
+    </td>
+    <td width="20%">
+      <img width="100%" alt="Photo 5" src="https://github.com/user-attachments/assets/dc9a85c1-de71-4a8f-8db8-50f75eabb967" />
+    </td>
+  </tr>
+</table>
+
 ### Microcontroller
 
 The EVSE uses an STM32F030C8T6 microcontroller.
